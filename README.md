@@ -21,5 +21,5 @@ python process_icews.py
 ```
 step 2: training the model
 ```
-python  learner.py --dataset ICEWS14 --emb_reg 0.005 --time_reg 0.02 --learning_rate 0.01  --rank 10000  --batch_size 2000  --max_epochs 15 --model TTComE
+python  learner.py --dataset ICEWS14 --emb_reg 0.005 --time_reg 0.02 --learning_rate 0.01  --rank 8000  --batch_size 2000  --max_epochs 15 --model TTComE
 ```
